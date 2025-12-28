@@ -1,5 +1,5 @@
 FROM alpine
 WORKDIR /app
-COPY app.sh .
-RUN chmod +x app.sh
-CMD ["./app.sh"]
+COPY app.sh /app/app.sh
+RUN chmod +x /app/app.sh
+CMD ["/app/app.sh"]
